@@ -1,5 +1,12 @@
 # React + Vite
 
+## Deploy to GitHub Pages
+
+The GitHub Actions workflow builds and deploys this app when changes are pushed
+to `main`. In the repository settings, set **Pages → Build and deployment →
+Source** to **GitHub Actions**. The app is configured for the repository URL
+`https://<owner>.github.io/LearnReact/`.
+
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
 Currently, two official plugins are available:

@@ -245,7 +245,7 @@ export default function TopicPage() {
       <ProsConsCard prosCons={topicData.prosCons} />
 
       {topicData.quiz && topicData.quiz.length > 0 && (
-        <Quiz questions={topicData.quiz} topicId={meta.id} />
+        <Quiz key={meta.id} questions={topicData.quiz} topicId={meta.id} />
       )}
 
       <CompleteButton $completed={isCompleted} onClick={handleToggleComplete}>

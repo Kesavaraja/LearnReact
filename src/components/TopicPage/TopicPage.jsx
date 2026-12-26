@@ -2,6 +2,7 @@ import { useEffect, useRef } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import styled from 'styled-components';
 import CodeExample from './CodeExample';
+import ProsConsCard from './ProsConsCard';
 import Quiz from '../Quiz/Quiz';
 import { useProgress } from '../../context/ProgressContext';
 import { getTopicMeta, getAdjacentTopics } from '../../data/tableOfContents';
@@ -240,6 +241,8 @@ export default function TopicPage() {
             return null;
         }
       })}
+
+      <ProsConsCard prosCons={topicData.prosCons} />
 
       {topicData.quiz && topicData.quiz.length > 0 && (
         <Quiz questions={topicData.quiz} topicId={meta.id} />

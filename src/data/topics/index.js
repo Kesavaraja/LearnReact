@@ -213,6 +213,13 @@ const topicMap = {
   },
 };
 
+import { topicProsCons } from '../topicProsCons';
+
 export function getTopicData(sectionSlug, topicSlug) {
-  return topicMap[sectionSlug]?.[topicSlug] || null;
+  const topic = topicMap[sectionSlug]?.[topicSlug];
+  if (!topic) return null;
+  return {
+    ...topic,
+    prosCons: topic.prosCons || topicProsCons[topic.id] || null,
+  };
 }

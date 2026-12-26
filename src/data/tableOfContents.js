@@ -21,6 +21,8 @@ export const tableOfContents = [
       { id: 'usememo', title: 'useMemo', path: '/hooks/usememo' },
       { id: 'usecallback', title: 'useCallback', path: '/hooks/usecallback' },
       { id: 'useref', title: 'useRef', path: '/hooks/useref' },
+      { id: 'uselayouteffect', title: 'useLayoutEffect & Timing', path: '/hooks/uselayouteffect' },
+      { id: 'usesyncexternalstore', title: 'useSyncExternalStore', path: '/hooks/usesyncexternalstore' },
       { id: 'usetransition', title: 'useTransition', path: '/hooks/usetransition' },
       { id: 'usedeferredvalue', title: 'useDeferredValue', path: '/hooks/usedeferredvalue' },
       { id: 'useid', title: 'useId', path: '/hooks/useid' },
@@ -100,6 +102,7 @@ export const tableOfContents = [
       { id: 'jest', title: 'Jest', path: '/testing/jest' },
       { id: 'react-testing-library', title: 'React Testing Library', path: '/testing/react-testing-library' },
       { id: 'vitest', title: 'Vitest', path: '/testing/vitest' },
+      { id: 'e2e-and-mocking', title: 'API Mocking (MSW) & E2E', path: '/testing/e2e-and-mocking' },
     ],
   },
   {
@@ -149,6 +152,48 @@ export const tableOfContents = [
     title: '16. Deployment',
     topics: [
       { id: 'deployment-optimization', title: 'Build & Deployment', path: '/deployment/deployment-optimization' },
+    ],
+  },
+  {
+    id: 'internals',
+    title: '17. React Internals & Architecture',
+    topics: [
+      { id: 'virtual-dom-reconciliation', title: 'Virtual DOM & Reconciliation', path: '/internals/virtual-dom-reconciliation' },
+      { id: 'fiber-and-batching', title: 'React Fiber, Batching & Events', path: '/internals/fiber-and-batching' },
+      { id: 'class-lifecycle-mapping', title: 'Class Lifecycles → Hooks', path: '/internals/class-lifecycle-mapping' },
+    ],
+  },
+  {
+    id: 'react-19',
+    title: '18. React 19 & Modern React',
+    topics: [
+      { id: 'react-19-features', title: 'React 19 Hooks, ref & Compiler', path: '/react-19/react-19-features' },
+      { id: 'server-components-ssr', title: 'SSR, Hydration & Server Components', path: '/react-19/server-components-ssr' },
+    ],
+  },
+  {
+    id: 'accessibility-security',
+    title: '19. Accessibility & Security',
+    topics: [
+      { id: 'accessibility', title: 'Accessibility (a11y)', path: '/accessibility-security/accessibility' },
+      { id: 'security-and-auth', title: 'Security (XSS, CSRF) & Auth', path: '/accessibility-security/security-and-auth' },
+    ],
+  },
+  {
+    id: 'system-design',
+    title: '20. Profiling & System Design',
+    topics: [
+      { id: 'profiling-virtualization', title: 'Profiling, Virtualization & Web Vitals', path: '/system-design/profiling-virtualization' },
+      { id: 'frontend-system-design', title: 'Frontend System Design', path: '/system-design/frontend-system-design' },
+    ],
+  },
+  {
+    id: 'interview-prep',
+    title: '21. Interview Prep & Machine Coding',
+    topics: [
+      { id: 'tricky-bug-scenarios', title: 'Tricky Bugs & Output Prediction', path: '/interview-prep/tricky-bug-scenarios' },
+      { id: 'machine-coding-challenges', title: 'Machine Coding Challenges', path: '/interview-prep/machine-coding-challenges' },
+      { id: 'interview-questions-bank', title: 'Curated Interview Q&A Bank', path: '/interview-prep/interview-questions-bank' },
     ],
   },
 ];

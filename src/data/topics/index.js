@@ -16,6 +16,8 @@ import usereducerTopic from './02-hooks/useReducer';
 import usememoTopic from './02-hooks/useMemo';
 import usecallbackTopic from './02-hooks/useCallback';
 import userefTopic from './02-hooks/useRef';
+import uselayouteffectTopic from './02-hooks/useLayoutEffect';
+import usesyncexternalstoreTopic from './02-hooks/useSyncExternalStore';
 import usetransitionTopic from './02-hooks/useTransition';
 import usedeferredvalueTopic from './02-hooks/useDeferredValue';
 import useidTopic from './02-hooks/useId';
@@ -63,6 +65,7 @@ import suspense from './09-performance/suspense';
 import jest from './10-testing/jest';
 import reactTestingLibrary from './10-testing/reactTestingLibrary';
 import vitest from './10-testing/vitest';
+import e2eAndMocking from './10-testing/e2eAndMocking';
 
 // 11 - TypeScript
 import typescriptReact from './11-typescript/typescriptReact';
@@ -89,6 +92,28 @@ import reactTable from './15-npm-packages/reactTable';
 // 16 - Deployment
 import deploymentOptimization from './16-deployment/deploymentOptimization';
 
+// 17 - React Internals & Architecture
+import virtualDomReconciliation from './17-internals/virtualDomReconciliation';
+import fiberAndBatching from './17-internals/fiberAndBatching';
+import classLifecycleMapping from './17-internals/classLifecycleMapping';
+
+// 18 - React 19 & Modern React
+import react19Features from './18-react-19/react19Features';
+import serverComponentsAndSsr from './18-react-19/serverComponentsAndSsr';
+
+// 19 - Accessibility & Security
+import accessibility from './19-accessibility-security/accessibility';
+import securityAndAuth from './19-accessibility-security/securityAndAuth';
+
+// 20 - Performance Profiling & System Design
+import profilingAndVirtualization from './20-system-design/profilingAndVirtualization';
+import frontendSystemDesign from './20-system-design/frontendSystemDesign';
+
+// 21 - Interview Prep & Machine Coding
+import trickyBugScenarios from './21-interview-prep/trickyBugScenarios';
+import machineCodingChallenges from './21-interview-prep/machineCodingChallenges';
+import interviewQuestionsBank from './21-interview-prep/interviewQuestionsBank';
+
 // Map: sectionSlug -> topicSlug -> topicData
 const topicMap = {
   fundamentals: { jsx, components, props, state, events },
@@ -100,6 +125,8 @@ const topicMap = {
     usememo: usememoTopic,
     usecallback: usecallbackTopic,
     useref: userefTopic,
+    uselayouteffect: uselayouteffectTopic,
+    usesyncexternalstore: usesyncexternalstoreTopic,
     usetransition: usetransitionTopic,
     usedeferredvalue: usedeferredvalueTopic,
     useid: useidTopic,
@@ -145,6 +172,7 @@ const topicMap = {
     jest,
     'react-testing-library': reactTestingLibrary,
     vitest,
+    'e2e-and-mocking': e2eAndMocking,
   },
   typescript: { 'typescript-react': typescriptReact },
   'error-handling': { 'error-boundaries': errorBoundaries },
@@ -161,6 +189,28 @@ const topicMap = {
     'react-table': reactTable,
   },
   deployment: { 'deployment-optimization': deploymentOptimization },
+  internals: {
+    'virtual-dom-reconciliation': virtualDomReconciliation,
+    'fiber-and-batching': fiberAndBatching,
+    'class-lifecycle-mapping': classLifecycleMapping,
+  },
+  'react-19': {
+    'react-19-features': react19Features,
+    'server-components-ssr': serverComponentsAndSsr,
+  },
+  'accessibility-security': {
+    accessibility,
+    'security-and-auth': securityAndAuth,
+  },
+  'system-design': {
+    'profiling-virtualization': profilingAndVirtualization,
+    'frontend-system-design': frontendSystemDesign,
+  },
+  'interview-prep': {
+    'tricky-bug-scenarios': trickyBugScenarios,
+    'machine-coding-challenges': machineCodingChallenges,
+    'interview-questions-bank': interviewQuestionsBank,
+  },
 };
 
 export function getTopicData(sectionSlug, topicSlug) {
